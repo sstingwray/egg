@@ -27,7 +27,6 @@ router.get('/', function(req, res, next) {
 
 /* GET image data. */
 router.get('/getImages', function(req, res, next) {
-  console.log(images)
   res.status(200).json({data: images});
 });
 
